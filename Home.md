@@ -4,10 +4,10 @@ Here you can find information about how to create and use xp storage signs
 
 ### Table of contents
  - Kinds of xp storages
-   - player local storage signs
-   - player ender storage signs
-   - group local storage signs
-   - group ender storage signs
+   - [players's local storage signs](https://github.com/Polygoncraft/XPStorageWiki/wiki/A-player's-local-storage-sign)
+   - [players's ender storage signs](https://github.com/Polygoncraft/XPStorageWiki/wiki/A-player's-ender-storage-sign)
+   - [groups's local storage signs](https://github.com/Polygoncraft/XPStorageWiki/wiki/A-group's-local-storage-sign)
+   - [groups's ender storage signs](https://github.com/Polygoncraft/XPStorageWiki/wiki/A-group's-ender-storage-sign)
  - creating your first xp storage sign
  - managing your xp storage signs
    - adding players to your shared storage signs
