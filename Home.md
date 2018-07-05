@@ -1,4 +1,4 @@
-Welcome to the XPStorageWiki wiki!
+Welcome to the XP Storage wiki!
 
 Here you can find information about how to create and use xp storage signs
 
